@@ -31,28 +31,22 @@ A classic online vinyl record store built with Node.js, Express, and SQLite. Bro
 
 ### Setup
 
-1. **Clone the repository**
-   ```bash
-   git clone <repository-url>
-   cd s03ir7pim0
-   ```
-
-2. **Install dependencies**
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Rebuild native modules** (if running on WSL or after moving the project)
+2. **Rebuild native modules** (if running on WSL or after moving the project)
    ```bash
    npm rebuild sqlite3
    ```
 
-4. **Start the server**
+3. **Start the server**
    ```bash
    npm start
    ```
 
-5. **Access the application**
+4. **Access the application**
    
    Open your browser and navigate to:
    ```
